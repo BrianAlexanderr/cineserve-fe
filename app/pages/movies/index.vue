@@ -1,0 +1,3 @@
+<template>
+  test movie
+</template>

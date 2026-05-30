@@ -1,0 +1,4 @@
+<template>
+  <MovieHero />
+  <MoviePlayingList />
+</template>
